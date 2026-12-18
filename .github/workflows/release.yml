@@ -21,7 +21,7 @@ jobs:
       run: |
         export CGO_ENABLED=0
         export GOOS=linux
-        export GOARCH=amd64
+        export GOARCH=arm64
         mkdir -p out
         # Add production flag to the build
         go build -a -installsuffix cgo -ldflags="-w -s -X main.build_date=$GITHUB_SHA -X main.production=true" -o out/backend .
